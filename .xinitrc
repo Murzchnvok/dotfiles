@@ -54,4 +54,7 @@ xrandr --dpi 120
 xset s off -dpms
 xsetroot -cursor_name left_ptr
 export SXHKD_SHELL="/bin/sh"
+export XDG_CURRENT_DESKTOP=bspwm
+export XDG_SESSION_DESKTOP=bspwm
+export DESKTOP_SESSION=bspwm
 exec dbus-launch --autolaunch=$(cat /var/lib/dbus/machine-id) bspwm

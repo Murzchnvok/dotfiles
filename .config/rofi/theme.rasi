@@ -1,0 +1,91 @@
+* {
+  background-color: transparent;
+
+  bg0: #282828;
+  bg1: #3c3836;
+  fg0: #fbf1c7;
+  fg1: #ebdbb2;
+
+  red0: #fb4934;
+  red1: #fb493415;
+  green0: #b8bb26;
+  green1: #b8bb2615;
+  yellow0: #fabd2f;
+  yellow1: #fabd2f15;
+  blue0: #83a598;
+  blue1: #83a59815;
+  purple0: #d3869b;
+  purple1: #d3869b15;
+  aqua0: #8ec07c;
+  aqua1: #8ec07c15;
+}
+
+configuration {
+  font: "JetBrainsMono Nerd Font Medium 12";
+
+  drun {
+    display-name: "";
+  }
+
+  run {
+    display-name: "";
+  }
+
+  window {
+    display-name: "";
+  }
+}
+
+window {
+  background-color: @bg0;
+  border: 2px;
+  border-color: @blue1;
+  border-radius: 6px;
+  padding: 6px;
+}
+
+mainbox {
+  children: [inputbar, listview];
+}
+
+inputbar {
+  background-color: @blue1;
+  border: 0 0 0 2px;
+  border-color: @blue0;
+  border-radius: 6px;
+  margin: 0 0 6px 0;
+}
+
+prompt {
+  enabled: false;
+  padding: 10px;
+  text-color: @blue0;
+}
+
+entry {
+  padding: 10px;
+  text-color: @blue0;
+}
+
+listview {
+  lines: 10;
+}
+
+element {
+  border: 0 0 0 2px;
+  border-radius: 6px;
+  padding: 10px;
+}
+
+element selected {
+  background-color: @red1;
+  border-color: @red0;
+}
+
+element-text {
+  text-color: @fg1;
+}
+
+element-text selected {
+  text-color: @red0;
+}

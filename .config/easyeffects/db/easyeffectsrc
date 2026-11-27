@@ -1,0 +1,16 @@
+[StreamInputs]
+inputDevice=alsa_input.pci-0000_03_00.6.analog-stereo
+plugins=deepfilternet#0,gate#0,deesser#0,compressor#0,equalizer#0
+visiblePlugin=compressor#0
+
+[StreamOutputs]
+outputDevice=alsa_output.pci-0000_03_00.6.analog-stereo
+plugins=equalizer#0
+visiblePlugin=equalizer#0
+
+[Window]
+height=1050
+showTrayIcon=false
+visiblePage=inputPage
+visiblePipeWirePage=clientsPage
+width=1920
